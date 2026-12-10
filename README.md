@@ -16,4 +16,4 @@
 
 ## 程式與發佈
 
-GitHub Pages 由 `main` 根目錄發佈。`index.html` 是完整可運作的單檔。美術與曲目為本作內容；未使用官方歌曲或遊戲資產。Three.js 依 MIT 授權隨 HTML 提供，授權文字嵌於檔頭。此遊戲不隸屬於 SEGA、Colorful Palette 或 Crypton Future Media。
+`main` 保存發佈版，GitHub Pages 由 `gh-pages` 根目錄上架。`index.html` 是完整可運作的單檔。美術與曲目為本作內容；未使用官方歌曲或遊戲資產。Three.js 依 MIT 授權隨 HTML 提供，授權文字嵌於檔頭。此遊戲不隸屬於 SEGA、Colorful Palette 或 Crypton Future Media。
